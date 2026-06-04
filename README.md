@@ -16,7 +16,7 @@
 - 🎧 **Hỗ trợ:** Trung tâm hỗ trợ người dùng tích hợp sẵn.
 
 ## 2.Video Demo
-[▶️ Xem Video Demo tại đây](https://drive.google.com/file/d/16MiKLJmJSvU6nmzIHOQjHv0GEORaqUlW/view?usp=sharing)
+[▶️ Xem Video Demo tại đây](https://drive.google.com/file/d/1NzIXP276mhnEgA901MB02qe7IlDtnlSP/view?usp=sharing)
 
 ---
 
